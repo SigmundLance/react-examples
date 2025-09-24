@@ -1,0 +1,21 @@
+
+:root{
+  --bg: #fff6f5;
+  --accent: #c62828;
+  --muted: #333;
+  --card: #fff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:var(--muted)}
+.app{max-width:900px;margin:28px auto;padding:18px}
+.hero{background:linear-gradient(90deg, rgba(198,40,40,0.06), rgba(0,0,0,0.02)); padding:18px;border-radius:8px; margin-bottom:18px}
+.hero h1{margin:0 0 6px 0; color:var(--accent)}
+.subtitle{margin:0 0 12px 0; color:#222}
+.controls{margin-top:8px}
+select{margin-left:8px;padding:6px;border-radius:6px;border:1px solid rgba(0,0,0,0.08)}
+.content{background:var(--card); padding:18px;border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.footer{margin-top:12px;text-align:center;color:#555}
+.card{padding:12px;border-radius:6px;border:1px dashed rgba(0,0,0,0.06); background:#fff}
+.counter{display:flex;gap:8px;align-items:center}
+.button{padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+.primary{background:var(--accent); color:white}
